@@ -1,7 +1,3 @@
-### pypi
-https://pypi.org/project/multiJump/
-### Install multiJump
-`pip3 install multiJump`
 ### Example
 ```
 import getpass
